@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PeliculasTop | Información sobre tus películas favorítas</title>
+  <meta name="description" content="PeliculasTop es una página web dedicada a proporcionar información detallada sobre películas y series de televisión. Encuentra reseñas, calificaciones y datos interesantes sobre tus títulos favoritos.">
+  <meta name="robots" content="follow, index">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="main-content" id="inicio">
+    <header>
+      <div class="header-left">
+        <div class="logo-content">
+          <img src="assets/peliculas-top-icon.png" alt="icono pagina" class="icono-pagina">
+          <p class="titulo-pagina">PelículasTop</p>
+        </div>
+        <ul class="categorias-inicio">
+          <li class="nav-inicio-link" id="inicio">Inicio</li>
+          <li class="nav-inicio-link" id="peliculas">Películas</li>
+          <li class="nav-inicio-link" id="series">Series</li>
+        </ul>
+      </div>
+      <div class="header-right">
+        <label for="buscar" class="label-buscar">
+          <img src="assets/search-icon.svg" alt="search-icon" class="buscar-icon">
+        </label>
+        <input type="text"  placeholder="Buscar..." class="input-buscar" id="buscar" autocomplete="off"> 
+      </div>
+      <div class="menu-hamburguesa">
+        <!-- <img class="menu-icon" src="assets/iconmonstr-menu-right-lined.svg" alt="menu"> -->
+      </div>
+    </header>
+    <section class="main main-inicio">
+      <div class="content"></div>
+
+    </section>
+    <footer>
+      <div class="footer-main">
+
+      <img src="assets/tmdb-logo.svg" alt="tmdb-logo" class="tmdb-logo">
+      <p>Todos los derechos de la base de datos de películas pertenece a 
+        <a class="link" rel="noreferrer" href="https://www.themoviedb.org/" target="_blank">TMDB</a>.
+      </p>
+      </div>
+      <p class="creador">Página creada y codificada por
+        <a class="link" href="https://oscaromargn.github.io/portafolio/">Oscar Garcia</a>
+      </p>
+    </footer>
+  </main>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
